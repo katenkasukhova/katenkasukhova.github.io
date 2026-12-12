@@ -90,12 +90,6 @@ img { max-width: 100%; display: block; }
 
 .btn--full { width: 100%; justify-content: center; }
 
-.contacts__telegram-text {
-    margin-bottom: 18px;
-    color: var(--text-light);
-    font-size: 0.95rem;
-}
-
 .burger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 8px; }
 .burger span { width: 20px; height: 1.5px; background: var(--text); transition: var(--transition); }
 .burger.active span:nth-child(1) { transform: rotate(45deg) translate(4px, 4px); }
@@ -669,9 +663,104 @@ img { max-width: 100%; display: block; }
 /* --- Contacts --- */
 .contacts__grid {
     display: grid;
-    grid-template-columns: 1.5fr 1fr;
-    gap: 60px;
-    align-items: start;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+    gap: 28px;
+    align-items: stretch;
+}
+
+.contacts__form {
+    position: relative;
+    min-height: 235px;
+    padding: 34px;
+    overflow: hidden;
+    border: 1px solid var(--cream-dark);
+    border-radius: 20px;
+    background: var(--white);
+    box-shadow: var(--shadow);
+}
+
+.contacts__form::after {
+    content: '';
+    position: absolute;
+    right: -42px;
+    bottom: -56px;
+    width: 156px;
+    height: 156px;
+    border: 1px solid rgba(168, 184, 156, 0.65);
+    border-radius: 50%;
+    box-shadow: 0 0 0 22px rgba(232, 133, 74, 0.08), 0 0 0 46px rgba(168, 184, 156, 0.12);
+}
+
+.contacts__telegram-mark {
+    position: absolute;
+    top: 24px;
+    right: 30px;
+    display: grid;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--green-light);
+    color: var(--green-dark);
+    font-size: 1rem;
+}
+
+.contacts__eyebrow {
+    display: block;
+    margin-bottom: 18px;
+    color: var(--orange);
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+}
+
+.contacts__telegram-text {
+    max-width: 430px;
+    margin: 0 0 26px;
+    color: var(--text);
+    font-size: clamp(1rem, 1.35vw, 1.25rem);
+    line-height: 1.45;
+}
+
+.contacts__telegram-btn {
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: 30px;
+    padding: 12px 18px 12px 20px;
+    border-radius: 999px;
+    background: var(--orange);
+    color: var(--white);
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    transition: var(--transition);
+}
+
+.contacts__telegram-btn span { font-size: 1.25rem; font-weight: 400; line-height: 0.8; }
+.contacts__telegram-btn:hover { background: var(--orange-light); transform: translateY(-2px); }
+
+.contacts__info {
+    display: flex;
+    align-items: center;
+    padding: 18px 6px 18px 18px;
+}
+
+.contacts__motivation { max-width: 430px; }
+.contacts__motivation-text { margin: 0 0 12px; color: var(--text); line-height: 1.55; }
+.contacts__motivation-text:first-child { font-family: var(--font-serif); font-size: 1.45rem; }
+
+.contacts__tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+.contacts__tags span {
+    padding: 6px 11px;
+    border: 1px solid var(--cream-dark);
+    border-radius: 999px;
+    color: var(--green-dark);
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
 }
 
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
