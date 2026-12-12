@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Творческие продукты — EKATERINA</title>
+    <link rel="icon" type="image/svg+xml" href="../Галерея/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .page-header {
+            padding: 100px 0 48px;
+            background: var(--cream);
+        }
+        .page-header__back {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--text-light);
+            letter-spacing: 1px;
+            margin-bottom: 24px;
+            transition: var(--transition);
+        }
+        .page-header__back:hover { color: var(--orange); }
+        .page-header h1 {
+            font-family: var(--font-serif);
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 500;
+            color: var(--text);
+            margin-bottom: 12px;
+        }
+        .page-header p {
+            font-size: 1rem;
+            color: var(--text-light);
+            max-width: 600px;
+            line-height: 1.7;
+        }
+        .projects {
+            padding: 60px 0 100px;
+            background: var(--white);
+        }
+        .projects__grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 24px;
+        }
+        .project-card {
+            background: var(--cream);
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--cream-dark);
+            transition: var(--transition);
+        }
+        .project-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+        }
+        .project-card__img {
+            height: 200px;
+            background: linear-gradient(135deg, var(--green-light), var(--cream));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .project-card__placeholder {
+            font-size: 3rem;
+            opacity: 0.3;
+        }
+        .project-card__body {
+            padding: 24px;
+        }
+        .project-card__tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+        .project-card__tag {
+            font-size: 0.65rem;
+            font-weight: 600;
+            color: var(--green-dark);
+            background: rgba(168,184,156,0.15);
+            padding: 4px 10px;
+            border-radius: 12px;
+            letter-spacing: 0.5px;
+        }
+        .project-card__title {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 8px;
+        }
+        .project-card__desc {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+<header class="header" id="header">
+    <div class="container header__inner">
+        <a href="../index.html" class="logo">
+            <span class="logo__name">ЕКАТЕРИНА СУХОВА</span>
+            <span class="logo__sub">Digital Creator</span>
+        </a>
+        <nav class="nav">
+            <a href="../index.html#about" class="nav__link">ОБО МНЕ</a>
+            <a href="../index.html#portfolio" class="nav__link">ПОРТФОЛИО</a>
+            <a href="../index.html#contacts" class="nav__link">КОНТАКТЫ</a>
+        </nav>
+        <a href="../index.html#contacts" class="btn btn--cta">ОБСУДИТЬ ПРОЕКТ ✦</a>
+    </div>
+</header>
+
+<section class="page-header">
+    <div class="container">
+        <a href="../index.html#portfolio" class="page-header__back">← Назад к портфолио</a>
+        <h1>Творческие продукты</h1>
+        <p>Тексты, изображения, видео, музыка и нейрофотосессии. Создаю контент, который вдохновляет.</p>
+    </div>
+</section>
+
+<section class="projects">
+    <div class="container">
+        <div class="projects__grid">
+
+            <div class="project-card">
+                <div class="project-card__img">
+                    <span class="project-card__placeholder">✍️</span>
+                </div>
+                <div class="project-card__body">
+                    <div class="project-card__tags">
+                        <span class="project-card__tag">Тексты</span>
+                        <span class="project-card__tag">Копирайтинг</span>
+                    </div>
+                    <h3 class="project-card__title">Тексты для бренда</h3>
+                    <p class="project-card__desc">Позиционирование, слоганы, описания услуг и посты для соцсетей. Единый голос бренда.</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-card__img">
+                    <span class="project-card__placeholder">🎨</span>
+                </div>
+                <div class="project-card__body">
+                    <div class="project-card__tags">
+                        <span class="project-card__tag">Изображения</span>
+                        <span class="project-card__tag">AI</span>
+                    </div>
+                    <h3 class="project-card__title">AI-иллюстрации</h3>
+                    <p class="project-card__desc">Генеративные изображения для постов, обложек, презентаций и рекламных креативов.</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-card__img">
+                    <span class="project-card__placeholder">🎬</span>
+                </div>
+                <div class="project-card__body">
+                    <div class="project-card__tags">
+                        <span class="project-card__tag">Видео</span>
+                        <span class="project-card__tag">Музыка</span>
+                    </div>
+                    <h3 class="project-card__title">Короткие видео и музыка</h3>
+                    <p class="project-card__desc">Монтаж, моушн-дизайн, генеративная музыка для контента и рекламы.</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-card__img">
+                    <span class="project-card__placeholder">📸</span>
+                </div>
+                <div class="project-card__body">
+                    <div class="project-card__tags">
+                        <span class="project-card__tag">Нейрофотосессии</span>
+                        <span class="project-card__tag">AI</span>
+                    </div>
+                    <h3 class="project-card__title">Нейрофотосессии</h3>
+                    <p class="project-card__desc">Портреты и стилизованные съёмки с помощью нейросетей. Уникальный визуал для личного бренда.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container footer__inner">
+        <div class="footer__top">
+            <div class="footer__brand">
+                <span class="logo__name">EKATERINA</span>
+                <span class="logo__sub">Digital Creator</span>
+            </div>
+            <p class="footer__copy">&copy; 2026 EKATERINA — Digital Creator</p>
+        </div>
+    </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
