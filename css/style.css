@@ -332,8 +332,8 @@ img { max-width: 100%; display: block; }
     font-size: 1rem;
     margin-bottom: 5px;
 }
-.hero .feature h4 { font-size: 0.72rem; margin-bottom: 2px; }
-.hero .feature p { font-size: 0.62rem; }
+.hero .feature h4 { font-size: clamp(0.82rem, 1vw, 1rem); margin-bottom: 4px; }
+.hero .feature p { font-size: clamp(0.7rem, 0.86vw, 0.82rem); line-height: 1.35; }
 
 .feature__icon {
     font-size: 1.3rem;
