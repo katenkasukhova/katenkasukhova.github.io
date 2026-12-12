@@ -222,6 +222,7 @@ img { max-width: 100%; display: block; }
     font-style: italic;
     color: var(--orange);
     margin: 0;
+    transform: translateY(-5px);
 }
 
 .hero__center .hero__description {
