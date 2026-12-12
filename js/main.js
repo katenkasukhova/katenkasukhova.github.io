@@ -301,14 +301,6 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // Form handling
-    const form = document.getElementById('contactForm');
-    form?.addEventListener('submit', (e) => {
-        e.preventDefault();
-        alert('Спасибо за обращение! Я свяжусь с вами в ближайшее время.');
-        form.reset();
-    });
-
     // Scroll reveal animation
     const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
 

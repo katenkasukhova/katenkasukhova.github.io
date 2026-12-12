@@ -90,6 +90,12 @@ img { max-width: 100%; display: block; }
 
 .btn--full { width: 100%; justify-content: center; }
 
+.contacts__telegram-text {
+    margin-bottom: 18px;
+    color: var(--text-light);
+    font-size: 0.95rem;
+}
+
 .burger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 8px; }
 .burger span { width: 20px; height: 1.5px; background: var(--text); transition: var(--transition); }
 .burger.active span:nth-child(1) { transform: rotate(45deg) translate(4px, 4px); }
