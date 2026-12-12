@@ -214,6 +214,13 @@ img { max-width: 100%; display: block; }
     margin-bottom: 0;
 }
 
+.hero__center .hero__description {
+    margin: 10px 0 0;
+    color: var(--text);
+    font-size: clamp(0.72rem, 1vw, 0.9rem);
+    line-height: 1.45;
+}
+
 /* Doors */
 .door { perspective: 800px; }
 
@@ -817,6 +824,7 @@ img { max-width: 100%; display: block; }
     .hero__bg-img { object-position: center; }
     .hero__center { top: 15%; width: 62%; padding: 7px 10px 6px; border-radius: 12px; }
     .hero__center .hero__title { font-size: clamp(1.3rem, 5.2vw, 1.8rem); }
+    .hero__center .hero__description { font-size: 0.72rem; }
     .hero__door-label { top: 68%; width: 32%; }
     .hero__door-label--left { left: 19%; }
     .hero__door-label--right { left: 49%; }
@@ -841,6 +849,14 @@ img { max-width: 100%; display: block; }
     scroll-margin-top: 80px;
     padding: 40px 0 80px;
     background: var(--white);
+}
+.collection__intro {
+    max-width: 620px;
+    margin: -12px auto 28px;
+    color: var(--text-light);
+    font-size: 0.95rem;
+    line-height: 1.5;
+    text-align: center;
 }
 .portfolio-minimal__grid {
     display: grid;
