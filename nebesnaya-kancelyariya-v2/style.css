@@ -1,0 +1,98 @@
+@font-face{font-family:Cormorant;src:url(cormorant-regular.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:Cormorant;src:url(cormorant-bold.woff) format("woff");font-weight:700;font-display:swap}
+:root{--forest:#18382e;--gold:#e5ca8d;--brass:#ad8a50;--paper:#f7efdc;--ink:#233d31;--wine:#922e2b}
+*{box-sizing:border-box}
+body{background:radial-gradient(ellipse at 50% 0%,#2c4b3b 0%,#18382e 47%,#122b23 100%);color:#f5efdf;font:18px Georgia,serif;min-height:100vh}
+h1,h2,h3,.sign,.paper small,.service-sign small{font-family:Cormorant,Georgia,serif;font-weight:700}
+button,a.action{background:linear-gradient(180deg,#ebd6a5,#d6b77c);color:#233b30;border:1px solid #aa874f;border-radius:4px;box-shadow:0 2px 6px #0003;font:700 19px Cormorant,Georgia,serif;padding:11px 22px;transition:background .15s,transform .15s;min-height:44px}
+button:hover,a.action:hover{background:#f0d9a5;transform:translateY(-1px)}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #c38b4e;outline-offset:3px}
+main{max-width:1180px;padding:24px 24px 0}
+.brand-star{display:block;width:40px;height:40px;margin:0 auto 5px;background:var(--gold);clip-path:polygon(50% 0,58% 32%,71% 42%,100% 50%,72% 58%,58% 71%,50% 100%,42% 71%,28% 58%,0 50%,28% 42%,42% 29%)}
+.brand-star.mini{width:24px;height:24px;margin:0 auto 10px}
+header{padding:10px 0 0}
+header h1{font-size:clamp(38px,6.1vw,76px);line-height:1;margin:7px 0 12px;color:var(--gold);letter-spacing:.015em;text-shadow:0 3px 4px #0004}
+header p,#home>p:first-child{margin:0;line-height:1.45;font-size:clamp(17px,2.1vw,22px)}
+#home>p:first-child{margin:0 0 25px}
+.windows{gap:20px;grid-template-columns:repeat(3,minmax(0,1fr))}
+#home .window{border:3px double #b4955c;border-radius:5px;text-align:center;padding:0 0 20px;background:linear-gradient(145deg,#2c4a3c,#19382e);min-height:0;box-shadow:0 12px 30px #0004;overflow:hidden;gap:0;position:relative}
+#home .window:hover{border-color:#f1d8a1;box-shadow:0 12px 34px #0006}
+.counter-photo{width:100%;aspect-ratio:2/1;background-image:url(windows.webp);background-repeat:no-repeat;background-size:100% 300%;background-position:center top;border-bottom:3px double #c2a266;display:block}
+.counter-photo[data-mode="permit"]{background-position:center center}
+.counter-photo[data-mode="found"]{background-position:center bottom}
+#home .window .symbol{display:none}
+#home .window h2{color:#f5dfb0;font-size:clamp(25px,2.8vw,33px);line-height:1.08;min-height:1.2em;margin:19px 10px 5px}
+#home .window p{line-height:1.45;margin:6px 12px 17px;font-size:16px;flex:1}
+#home .window button{margin-top:auto}
+footer{padding:25px 0 24px}
+footer>p{margin:34px 0 0;font-size:15px;color:#dfd5ba}
+#service,#exchange{max-width:760px;margin:22px auto 0}
+#service>button,#exchange>button{margin:0 0 12px;background:transparent;color:var(--gold);border:1px solid #b4955c;box-shadow:none;padding:8px 16px}
+.service-sign{margin:0 auto;text-align:center;color:#e5ca8d}
+.service-sign h2{font-size:clamp(28px,5vw,47px);line-height:1.05;margin:6px 0 10px}
+.service-sign p{font-size:17px;margin:10px auto 19px;color:#f5efdf}
+.service-sign small,.window-num{font:700 15px Cormorant,Georgia,serif;letter-spacing:2px;color:var(--gold)}
+.service-photo{max-width:720px;margin:0 auto 20px;border:3px double #b4955c;box-shadow:0 8px 20px #0005;border-radius:4px}
+form,.paper{color:var(--ink);background:radial-gradient(ellipse at center,#fbf5e6 50%,#e0cba5 120%);border:5px double #a88956;border-radius:2px;padding:clamp(20px,5vw,42px);box-shadow:0 10px 30px #0004;max-width:650px;margin:22px auto;position:relative}
+form h2,.paper h2{font-size:clamp(29px,5vw,40px);line-height:1.05;margin:10px 0 20px}
+form h2{text-align:center}
+form label{font-size:16px;font-weight:700;margin:18px 0 7px;line-height:1.45}
+form input,form textarea{background:#fffaf0;border:1px solid #ae9b77;border-radius:4px;color:var(--ink);font:17px Georgia,serif;padding:10px}
+form textarea{resize:vertical;min-height:84px}
+form button{display:inline-block}
+form p:has(button){text-align:center}
+#status{color:#ead9af;margin:16px auto;line-height:1.45}
+.paper{text-align:center;overflow-wrap:anywhere;line-height:1.45}
+.paper small{font-size:14px;letter-spacing:1.5px}
+.paper h2{color:var(--ink);margin:14px auto 20px}
+.paper h3{font-size:clamp(24px,4vw,36px);line-height:1.2;white-space:pre-wrap;margin:10px 0 20px}
+.paper p{margin:14px 0}
+.paper .brand-star{background:#9e783e}
+#docTitle.found-title{font-size:clamp(22px,5vw,37px)}
+#result .seal{border-color:var(--wine);color:var(--wine);font:700 30px Cormorant,Georgia,serif;width:154px;height:154px;transform:rotate(-8deg)}
+#result .seal span{font:700 10px Georgia,serif}
+#result .seal.found{width:245px;height:100px;border-radius:2px}
+#result .seal .seal-star{font-size:20px;line-height:1;margin:0 0 3px}
+#result .seal #stamp{line-height:1.2}
+#result>small:last-child{font-family:Georgia,serif;font-weight:400;font-size:11px;letter-spacing:0;line-height:1.4}
+.result-footer{display:block;margin-top:25px;border-top:1px solid #b79b66;padding-top:12px}
+#delivery{text-align:center;margin:20px auto 30px}
+#delivery h2{font-size:32px;margin:12px 0 5px;color:var(--gold)}
+.scroll-art{height:150px;max-width:310px;margin:30px auto;position:relative;border-radius:7px;background:repeating-linear-gradient(90deg,#d7b97e1a 0 2px,#ffffff08 2px 4px),linear-gradient(90deg,#bb965d 0%,#f2dfb6 8%,#f9edce 25%,#e8c994 95%,#a27c46);box-shadow:0 10px 12px #0007;transform:rotate(-5deg);display:grid;place-items:center}
+.scroll-art:before,.scroll-art:after{content:"";position:absolute;top:-8px;bottom:-8px;width:25px;border-radius:13px;background:linear-gradient(90deg,#b08752,#f5e2bd 28%,#d1ac6c 62%,#8c653c);box-shadow:2px 3px 4px #0004}
+.scroll-art:before{left:-8px}.scroll-art:after{right:-8px}
+.scroll-art .ribbon{position:absolute;height:34px;width:100%;top:calc(50% - 17px);background:#612d29;box-shadow:0 2px 3px #0004}
+.wax{position:relative;display:grid;place-items:center;width:58px;height:58px;background:radial-gradient(circle at 34% 30%,#a95347,#722b29 70%,#491b1b);border:3px double #b76d57;border-radius:48% 52% 47% 53%;box-shadow:2px 3px 5px #0005;color:#e1b080}
+.wax .brand-star{background:#e2af7a;width:30px;height:30px;margin:0}
+#resultActions .growth-actions{flex-basis:100%}
+iframe{background:transparent;display:block;width:100%;height:900px;border:0}
+.share-dialog{background:#203e32;color:#f5efdf;border:3px double #b4955c;border-radius:5px}
+.share-dialog h2{font-family:Cormorant,Georgia,serif;font-size:30px}
+.share-grid a,.share-grid button{background:#fbf3e1;border-radius:4px}
+.share-grid svg{height:32px;width:32px}
+.share-url{background:#f8efdc;color:#233b30;border:1px solid #a68b56;border-radius:4px;padding:10px}
+.exchange-page{padding:0 12px 12px;min-height:0;background:transparent}
+.exchange-page main{max-width:720px;padding:0}
+.exchange-page .sign{box-shadow:none;border:0;background:transparent;padding:0 0 12px;color:var(--gold);border-radius:0}
+.exchange-page .sign h1{font-size:clamp(32px,5.5vw,48px);letter-spacing:.015em;margin:5px 0}
+.exchange-page .sign small{letter-spacing:1.5px;font:700 15px Cormorant,Georgia,serif}
+.exchange-page .window{border:0;border-radius:0;box-shadow:none;background:transparent;padding:0;margin:0;overflow:visible}
+.exchange-page .window:before,.exchange-page .window:after,.exchange-page .counter{display:none}
+.exchange-page #welcome{padding:0 0 5px;text-shadow:none}
+.exchange-page #welcome h2{font-size:32px;line-height:1.05;margin:17px 0 8px;color:var(--gold)}
+.exchange-page #welcome small{background:transparent;color:var(--gold);border:none;box-shadow:none;padding:0;font:700 15px Cormorant,Georgia,serif;letter-spacing:1.5px}
+.exchange-page .counter-photo{border:3px double #b4955c;border-radius:4px;box-shadow:0 8px 20px #0005;margin:8px 0 20px}
+.exchange-page #form,.exchange-page #receipt{text-align:left}
+.exchange-page #form textarea{min-height:72px;line-height:26px;background-image:repeating-linear-gradient(transparent 0 25px,#bdb39c 25px 26px)}
+.exchange-page .paper small{display:block;text-align:center;font-size:13px}
+.exchange-page #receipt h2{text-align:center}
+.exchange-page #parcel h2{font-size:36px;color:var(--gold)}
+.exchange-page #receipt .stamp{font:700 27px Cormorant,Georgia,serif;letter-spacing:1px}
+.exchange-page .note{font-size:13px;color:#dfd5ba}
+.exchange-page .paper button{margin:6px 4px}
+@media(max-width:780px){main{padding:18px 15px 0}.windows{gap:12px}#home .window h2{font-size:25px}#home .window p{font-size:15px}#home .window button{padding:10px 15px}}
+@media(max-width:620px){.windows{grid-template-columns:1fr;max-width:430px;margin:auto;gap:17px}#home .window{padding-bottom:17px}#home .window h2{font-size:30px;margin-top:14px}#home .window p{margin-bottom:13px}header h1{font-size:44px}#home>p:first-child{margin-bottom:20px}.brand-star{width:32px;height:32px}footer{padding-top:22px}#service,#exchange{margin-top:16px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{body{background:#fff!important;padding:0}.service-photo,.service-sign,#delivery,header,footer,.actions,#home,#exchange,#form,#status,.growth-actions,.paper button,.exchange-page .note{display:none!important}main,#service{padding:0;margin:0;max-width:none}.paper{margin:0 auto;box-shadow:none;print-color-adjust:exact;-webkit-print-color-adjust:exact;max-width:none;width:100%}.paper[hidden]{display:none!important}.exchange-page #receipt{display:block!important}.exchange-page #receipt[hidden]{display:none!important}#service>button{display:none!important}}
+.exchange-page.standalone{background:radial-gradient(ellipse at top,#2c4b3b,#18382e 60%,#122b23);padding-top:24px;min-height:100vh}
+@media(min-width:621px){#home .window h2{min-height:2.16em;display:grid;place-items:center}}
